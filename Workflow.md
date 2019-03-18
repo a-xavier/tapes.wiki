@@ -1,5 +1,5 @@
 # TAPES Workflow
-Here you can find an example for workflow starting from a multi-sample VCF file and a fresh ANNOVAR download
+Here you can find an example for workflow starting from a __*multi-sample VCF*__ file and a fresh ANNOVAR download
 
 First use:  
 ```python tapes.py db -s -A /path/to/annovar/```  
