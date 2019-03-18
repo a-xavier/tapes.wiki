@@ -6,4 +6,4 @@ You will find here a detailed explanation of each function TAPES has to offer.
 - annotate
 - db
 - [decompose](https://github.com/a-xavier/tapes/wiki/Decompose-option)
-- analyse
+- [analyse](https://github.com/a-xavier/tapes/wiki/Analyse-option)
