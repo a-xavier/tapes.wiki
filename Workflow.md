@@ -1,4 +1,4 @@
-# Workflow
+# TAPES Workflow
 Here you can find an example for workflow starting from a multi-sample VCF file and a fresh ANNOVAR download
 
 First use:  
