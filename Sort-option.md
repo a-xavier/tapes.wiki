@@ -15,10 +15,14 @@ The output file can be:
 - a folder containing either multiple txt (tab separated) or csv (comma separated) files.
 
 ## EXAMPLES 
+### Simple examples
+
 ```python tapes.py sort -i /path/to/annotated_file.vcf -o /path/to/output.txt ``` for txt+xlsx output  
 ```python tapes.py sort -i /path/to/annotated_file.vcf -o /path/to/output.csv ``` for csv+xlsx output  
 ```python tapes.py sort -i /path/to/annotated_file.vcf -o /path/to/output/ ``` for folder csv output  
 ```python tapes.py sort -i /path/to/annotated_file.vcf -o /path/to/output/ --tab ``` for folder txt output  
+### Full command
+```python tapes.py sort -i /path/to/annotated_file.vcf -o /path/to/output/ --tab --acmg --by_sample --by_gene --enrichr --disease "autosomal dominant" --kegg "Pathways in cancer" --list "ATM APC MUTYH AKT1 CASP8 DMD MSH3 MSH6 MLH1 MSH2 POLE POLD POLQ KRAS" -a hg19 --BIG --trio ./trio.txt  ```
 
 ## OPTIONS
  * ```--acmg```|_flag_| Will check for all necessary annotations before proceeding. Will exit the program if alle the necessary annotations were not found. Do not use this unless your annotation file is fully "TAPES compliant"
