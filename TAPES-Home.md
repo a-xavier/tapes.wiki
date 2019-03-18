@@ -2,7 +2,7 @@ Welcome to the TAPES wiki!
 
 You will find here a detailed explanation of each function TAPES has to offer.
 
-- sort
+- [sort](https://github.com/a-xavier/tapes/wiki/Sort-option)
 - annotate
 - db
 - decompose
