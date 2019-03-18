@@ -27,7 +27,7 @@ The output file can be:
 ## OPTIONS
  * ```--acmg```|_flag_| Will check for all necessary annotations before proceeding. Will exit the program if alle the necessary annotations were not found. Do not use this unless your annotation file is fully "TAPES compliant"
 * ```-D``` ```--disease``` |_string_| Will generate a report similar to the main report including only the variants involved in a particular disease. Based on the Disease column from ANNOVAR - default = "cancer"  
-* ```-E``` ```--enrichr```|_string_| Implementation of the EnrichR API. Analyse top mutations (>0.85 in Pathology prediction) with EnrichR API to determine the pathways disrupted by pathogenic variants - default = GO_Biological_Process_2018 -
+* ```-e``` ```--enrichr```|_string_| Implementation of the EnrichR API. Analyse top mutations (>0.85 in Pathology prediction) with EnrichR API to determine the pathways disrupted by pathogenic variants - default = GO_Biological_Process_2018 -
 See [Instruction manual](https://github.com/a-xavier/tapes/blob/master/TAPES_Manual.pdf) for the full list of available EnrichR Libraries  
 * ```--BIG```|_0 to 1 float_|If your file is particularly big, remove variants that are not likely to be pathogenic from the output.Take the percentage of chance to be pathogenic as an argument - default = 0.35  
 * ```--list``` |_string_ or _path_| Will generate a report similar to the main report including only variants found in genes list. Using gene symbols. Can use either a string containing gene symbols separated by a space and in quotes(eg. "MLH1 APC MLH2 BRCA2 PTEN") or a txt file with one gene symbol per line  
