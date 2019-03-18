@@ -5,5 +5,5 @@ You will find here a detailed explanation of each function TAPES has to offer.
 - [sort](https://github.com/a-xavier/tapes/wiki/Sort-option)
 - annotate
 - db
-- decompose
+- [decompose](https://github.com/a-xavier/tapes/wiki/Decompose-option)
 - analyse
