@@ -14,7 +14,7 @@ TAPES allow to output either annotated csv (comma separated), txt (tab separated
 To annotate a vcf files using just the necessary annotation for TAPES, then run:  
 ```python tapes.py annotate -i /path/to/variant_file.bcf -o /path/to/annotated_file.vcf --amcg```
 
-The ```--acmg``` tag will only use the necessary annotations for TAPES.
+The ```--acmg``` tag will only use the [necessary annotations](https://github.com/a-xavier/tapes/wiki/Necessary-Annotations) for TAPES.
 
 ## Full annotations and db_vcf.json
 If you want to annotate your files with other annotations, open the file **db_vcf.json** with any editor. It will show every databases detected in your annovar folder. Replace "**NO**" by "**YES**" for the databases you wish to use for annotation.   
