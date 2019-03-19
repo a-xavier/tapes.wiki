@@ -5,7 +5,7 @@ Decomposing vcf files allow remove multi-alleles (eg. REF-A ALT-T,C,GT) loci fro
 
 # Usage
 
-```python tapes.py decompose ./input.vcf ./output_decomposed.vcf```
+```python tapes.py decompose -i ./input.vcf -o ./output_decomposed.vcf```
 
 # Credits
 
