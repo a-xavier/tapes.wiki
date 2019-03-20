@@ -22,6 +22,6 @@ analyse will only work one report at a time. For example:
 See the entire details of options at the [sort function page](https://github.com/a-xavier/tapes/wiki/Sort-option).  
 * ```--by_gene```
 * ```--by_sample```
-* ```list``` and ```--kegg```
+* ```--list``` and ```--kegg```
 * ```--enrichr```
 * ```--disease```
