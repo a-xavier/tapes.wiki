@@ -1,7 +1,9 @@
 # ```annotate```
 annotate will use ANNOVAR to annotate a vcf file using a simplified command line.
 
-If you have not already, you should read the entry about [database management](https://github.com/a-xavier/tapes/wiki/Database-Management) first. 
+If you have not already, you should read the entry about [database management](https://github.com/a-xavier/tapes/wiki/Database-Management) first.  
+TAPES will accept **vcf**, **bcf**, **gzipped bcf** and **vcf** as well as **bgzipped vcf** as input for annotation.
+All formats will be **converted to decomposed vcf** prior to annotation.
 
 ### Input file 
 ```-i``` ```--input```
@@ -19,8 +21,10 @@ The ```--acmg``` tag will only use the [necessary annotations](https://github.co
 ## Full annotations and db_vcf.json
 If you want to annotate your files with other annotations, open the file **db_vcf.json** with any editor. It will show every databases detected in your annovar folder. Replace "**NO**" by "**YES**" for the databases you wish to use for annotation.   
 Then run:  
-```python tapes.py annotate -i /path/to/variant_file.vcf -o /path/to/annotated_file.vcf ```
+```python tapes.py annotate -i /path/to/variant_file.vcf -o /path/to/annotated_file.vcf --ref_anno knownGene ```
 
 ## OPTIONS
-TODO FINISH
+* ```-a``` ```--assembly```|_string_| The assembly used. Either hg19 or hg38 - default = hg38
+* ```--acmg```|_flag_| Bypassed the **db_vcf.json** file and only annotate the variant file with the necessary annotations for TAPES sorting.
+* ```--ref_anno```|_string_| The reference annotation system used. Either 'refGene' for RefSeq, 'ensGene' for ENSEMBL or 'knownGene' for UCSC annotation - default = refGene
 
