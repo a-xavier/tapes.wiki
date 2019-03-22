@@ -12,6 +12,8 @@ TAPES will accept vcf, bcf, gzipped bcf and bgzipped vcf as input files for the 
 ```-o``` ```--output```
 TAPES allow to output either annotated csv (comma separated), txt (tab separated) or vcf files. 
 
+**WARNING** If your vcf is multi-sample and your output is csv or txt, two files will be created. One file without the sample genotyping and one file with the sample genotyping data, which will have the suffix: "_with_samples"
+
 ## Simplified annotation  
 To annotate a vcf files using just the necessary annotation for TAPES, then run:  
 ```python tapes.py annotate -i /path/to/variant_file.bcf -o /path/to/annotated_file.vcf --amcg```
