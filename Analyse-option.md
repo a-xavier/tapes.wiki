@@ -27,7 +27,7 @@ See the entire details of options at the [sort function page](https://github.com
 * ```--disease```
 
 ### Analysis strategies 
-Options such as  ```--disease```, ```--list``` and ```--kegg``` will output a file with a similar format to the main report. They will only keep genes passing a filter.
+Options such as  ```--disease```, ```--list``` and ```--kegg``` will output a file with a similar format to the main report. The output file will only keep genes passing a filter.
 
 This means that those can be used with other options such as ```--by_gene``` or ```--by_sample```.
 
