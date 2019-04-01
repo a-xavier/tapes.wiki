@@ -1,4 +1,4 @@
-### Necessary annotations
+### ANNOVAR Necessary annotations
 
 TAPES need a number of annotations to give the best possible estimation of a variant pathogenicity.
 You can use the ```--acmg``` flag when annotating with TAPES to directly use them.
@@ -16,4 +16,30 @@ The necessary/recommended databases are the following:
 
 If one or more these annotations are missing. Do not use the ```--acmg``` flag while sorting.  
 TAPES will prioritise the variant using as many annotation as possible but will obviously be less powerfull.  
+
+### VEP Necessary annotations  
+
+TAPES processing of VEP annotated vcf relies heavily on dbNSFP annotations. 
+RefSeq reference annotations are recommended for VEP annotated vcf processing.
+
+__Necessary dbNSFP annotations__ : 
+- Interpro (for domain annotation)
+- for prediction:
+  - SIFT
+  - LRT
+  - MutationTaster 
+  - MutationAssessor
+  - FATHMM
+  - fathmm-MKL
+  - PROVEAN 
+  - MetaSVM and MetaLR
+  - M-CAP
+  - GenoCanyon
+  - GERP++
+  - Polyphen-2
+- clinvar
+- gnomad_exome __or__ ExAC
+- gnomad_genome
+- dbscSNV
+
 
