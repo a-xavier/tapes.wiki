@@ -42,7 +42,7 @@ See [Instruction manual](https://github.com/a-xavier/tapes/blob/master/TAPES_Man
 * ```-t``` ```--threads``` |int| Number of threads to use for sorting | Still not optimised and require a large amount of ram ( around 2Gb per thread + 2*size of the input file) 
 * ```--tab``` |_flag_| If the output mode is folder, outputs txt (tab separated) files instead of csv (comma separated)
 
-* ```--trio```|_path_| Path to a tab separated txt file. Use if you have trio data with unnaffected parents to detect de-novo mutations. Necessary for ACMG PS2 criteria  
+* ```--trio```|_path_| Path to a tab separated txt file. Use if you have trio data with unnaffected parents to detect de-novo mutations. Necessary for ACMG PS2 criteria. [See the trio wiki page for more information](https://github.com/a-xavier/tapes/wiki/Trio).
 
 * ```--pp2_percent```|_0 to 100 int_|Threshold for PP2, considering PP2 positive if variant is missense in a gene where more than the threshold are pathogenic missense - default = 80  
 * ```--pp2_min```|_int_| Number of minimum pathogenic missense variants in gene to consider PP2  
