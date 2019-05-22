@@ -8,4 +8,5 @@ You will find here a detailed explanation of each function TAPES has to offer.
 - [decompose](https://github.com/a-xavier/tapes/wiki/Decompose-option)
 - [analyse](https://github.com/a-xavier/tapes/wiki/Analyse-option)
 
-You can also check this example of [TAPES workflow](https://github.com/a-xavier/tapes/wiki/Workflow).
+You can also check this example of [TAPES workflow](https://github.com/a-xavier/tapes/wiki/Workflow).  
+Please check the [warning section](https://github.com/a-xavier/tapes/wiki/Warnings) for a few caveats.
