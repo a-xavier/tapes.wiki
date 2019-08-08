@@ -1,4 +1,6 @@
-Welcome to the TAPES wiki!
+Welcome to the TAPES wiki!  
+
+See the [Quick start](https://github.com/a-xavier/tapes/wiki/Quick-Start) section.
 
 You will find here a detailed explanation of each function TAPES has to offer.
 
