@@ -34,8 +34,8 @@ The output file can be:
 * ```--cutoff```|_0 to 1 float_| Select the cutoff for "rare" variant. Used in ACMG BS1 - default = 0.005  
 * ```-d``` ```--disease``` |_string_| Will generate a report similar to the main report including only the variants involved in a particular disease. Based on the Disease column from ANNOVAR - default = "cancer"  
 * ```-e``` ```--enrichr```|_string_| Implementation of the EnrichR API. Analyse top mutations (>0.85 in Pathology prediction) with EnrichR API to determine the pathways disrupted by pathogenic variants - default = GO_Biological_Process_2018 -
-See [Instruction manual](https://github.com/a-xavier/tapes/blob/master/TAPES_Manual.pdf) for the full list of available EnrichR Libraries  
-* ```--kegg``` |_string_|Similar to list but if you do not know all the genes involved in a given pathway. Will generate a report similar to the main report including only variants found in the genes related to a given pathway. See [Instruction manual](https://github.com/a-xavier/tapes/blob/master/TAPES_Manual.pdf) for the full list of available pathways  
+See [the EnrichR librairies page](https://github.com/a-xavier/tapes/wiki/EnrichR-Libraries) for the full list of available EnrichR Libraries  
+* ```--kegg``` |_string_|Similar to list but if you do not know all the genes involved in a given pathway. Will generate a report similar to the main report including only variants found in the genes related to a given pathway. See [the KEGG pathways page](https://github.com/a-xavier/tapes/wiki/KEGG-pathways) for the full list of available pathways  
 
 
 * ```--list``` |_string_ or _path_| Will generate a report similar to the main report including only variants found in genes list. Using gene symbols. Can use either a string containing gene symbols separated by a space and in quotes(eg. "MLH1 APC MLH2 BRCA2 PTEN") or a txt file with one gene symbol per line  
