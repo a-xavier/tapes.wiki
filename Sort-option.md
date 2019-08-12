@@ -24,6 +24,14 @@ The output file can be:
 ### Example of full command
 ```python tapes.py sort -i /path/to/annotated_file.vcf -o /path/to/output/ --tab --acmg --by_sample --by_gene --enrichr --disease "autosomal dominant" --kegg "Pathways in cancer" --list "ATM APC MUTYH AKT1 CASP8 DMD MSH3 MSH6 MLH1 MSH2 POLE POLD POLQ KRAS" -a hg19 --BIG --trio ./trio.txt  ```
 
+## Reports 
+
+The different reports generated (if using the FOLDER mode) will have different suffixes appended to them.
+For example:  
+
+- report_**by_sample**.txt for the ```--by_sample``` option
+- report_**GO_Biological_Process_2018**.txt for the ```--enrichr``` option using the GO_Biological_Process_2018 library
+
 ## OPTIONS  
 
 * ```-a``` ```--assembly``` |_string_| The assembly used. Either hg19 or hg38 - default is hg19  
