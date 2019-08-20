@@ -19,5 +19,5 @@
 # Using the toy dataset  
 
 try:  
-```python tapes.py sort -i ./toy_dataset/toy_annovar_multi.vcf –o ./Reports/ --tab --by_gene --by_sample --enrichr --list "MLH1 MSH6 MSH2" --disease "autosomal dominant" --kegg "pathways in cancer" ```
+```python tapes.py sort -i ./toy_dataset/toy_annovar_multi.vcf -o ./Reports/ --tab --by_gene --by_sample --enrichr --list "MLH1 MSH6 MSH2" --disease "autosomal dominant" --kegg "pathways in cancer" ```
  
