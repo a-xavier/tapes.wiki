@@ -1,25 +1,30 @@
-# TAPES Workflow
-Here you can find an example for workflow starting from a __*multi-sample VCF*__ file and a fresh [ANNOVAR download](http://www.openbioinformatics.org/annovar/annovar_download_form.php)
+# TAPES Workflow using the provided toy dataset
+Here you can find an example for workflow starting from a __*multi-sample VCF*__ file and a fresh [ANNOVAR download](http://www.openbioinformatics.org/annovar/annovar_download_form.php)  
+
+First, ```cd``` to the main TAPES folder.  
 
 First use:  
-```python tapes.py db -s -A /path/to/annovar/```  
+```python3 tapes.py db -s -A /path/to/annovar/```  
 To determine the ANNOVAR folder.  
 
 Then:  
-```python tapes.py db -b --acmg```  
+```python3 tapes.py db -b --acmg```  
 To download necessary databases (this might take some time).  
 
 Then:  
-```python tapes.py annotate -i /path/to/multi-sample.vcf -o /path/to/annotated.vcf --acmg```  
+```python3 tapes.py annotate -i ./toy_dataset/toy_multi.vcf -o ./annotated_multi.vcf --acmg```   
+
 To annotate the original vcf.
 
 Then either: 
-* ```python tapes.py sort -i /path/to/annotated.vcf -o /path/to/output/ --tab --acmg```  
+* ```python3 tapes.py sort -i ./annotated_multi.vcf -o ./toy_report/ --tab```    
+
 To prioritise the annotated vcf and generate the main output.  
   
 **or**  
    
-* ```python tapes.py sort -i /path/to/annotated.vcf -o /path/to/output/ --tab --acmg --by_gene --by_sample --disease cancer --enrichr --list "TP53 BRCA1 BRCA2 PTEN KRAS"```   
+* ```python3 tapes.py sort -i ./annotated_multi.vcf -o ./toy_reports/ --tab --by_gene --by_sample --disease cancer --enrichr --list "TP53 BRCA1 BRCA2 PTEN KRAS" --trio ./toy_dataset/trio.txt   --kegg "pathways in cancer"```
+
 To prioritise the annotated vcf, generate the main output and other few secondary reports
 
 
