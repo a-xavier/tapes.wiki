@@ -7,7 +7,7 @@ usage :
 ```python3 tapes.py sort -i ./input.vcf -o ./output_folder/ --enrichr GO_Molecular_Function_2018```  
 ```python3 tapes.py sort -i ./input.vcf -o ./output_folder/ -e GO_Molecular_Function_2018```
 
-By using the option ```-e``` or ```--enrichr``` ([see here for possible libraries](https://github.com/a-xavier/tapes/wiki/EnrichR-Libraries)) --by_gene with the analyse or sort option, you will generate a report containing a pathway analysis of the genes containing probably pathogenic variants.
+By using the option ```-e``` or ```--enrichr``` ([see here for possible libraries](https://github.com/a-xavier/tapes/wiki/EnrichR-Libraries)) with the ```analyse``` or ```sort``` option, you will generate a report containing a pathway analysis of the genes containing probably pathogenic variants.
 
 This generates a list of genes containing at least one probably pathogenic variant (probability of pathogenicity >= 0.85) and perform a pathway analysis using this gene-list.
 
