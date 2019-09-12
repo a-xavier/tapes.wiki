@@ -1,7 +1,7 @@
 # ```db``` and ANNOVAR Database Management
 
 db is the option to manage your ANNOVAR databases.
-First you need to download [ANNOVAR] (http://annovar.openbioinformatics.org/en/latest/user-guide/download/).
+First you need to [download ANNOVAR](http://annovar.openbioinformatics.org/en/latest/user-guide/download/).
 
 ## First use 
 If you use TAPES to manage ANNOVAR databases for the first time you need to provide the location of your ANNOVAR folder using:  
