@@ -24,7 +24,7 @@ RefSeq reference annotations are recommended for VEP annotated vcf processing.
 
 __Necessary dbNSFP annotations__ : 
 - Interpro (for domain annotation)
-- for prediction:
+- for in-silico prediction:
   - SIFT
   - LRT
   - MutationTaster 
