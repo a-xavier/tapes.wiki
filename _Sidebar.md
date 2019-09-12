@@ -14,7 +14,7 @@
 [--by_sample](https://github.com/a-xavier/tapes/wiki/by_sample)  
 [--enrichr](https://github.com/a-xavier/tapes/wiki/Enrichr-pathway-analysis)  
 [--list](https://github.com/a-xavier/tapes/wiki/gene-list)  
-[--disease]()  
+[--disease](https://github.com/a-xavier/tapes/wiki/Diseases-filtering)  
 [--kegg]()  
 ### Infos
 [PS4/Enrichment](https://github.com/a-xavier/tapes/wiki/PS4-calculation)  
