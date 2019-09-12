@@ -9,6 +9,13 @@
 - ### [Virtual Environment](https://github.com/a-xavier/tapes/wiki/Virtual-Environment)
 - ### [Quick Start](https://github.com/a-xavier/tapes/wiki/Quick-Start)
 - ### [Toy Workflow](https://github.com/a-xavier/tapes/wiki/Workflow)
+## Reports
+- ### [--by_gene]()
+- ### [--by_sample]()
+- ### [--enrichr]()
+- ### [--list]()
+- ### [--disease]()
+- ### [--kegg]()
 ## Infos
 - ### [PS4/Enrichment](https://github.com/a-xavier/tapes/wiki/PS4-calculation)
 - ### [ACMG assignment](https://github.com/a-xavier/tapes/wiki/ACMG-criteria-assignment)
