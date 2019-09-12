@@ -11,7 +11,7 @@
 [Toy Workflow](https://github.com/a-xavier/tapes/wiki/Workflow)  
 ### Reports
 [--by_gene](https://github.com/a-xavier/tapes/wiki/by_gene)  
-[--by_sample]()  
+[--by_sample](https://github.com/a-xavier/tapes/wiki/by_sample)  
 [--enrichr]()  
 [--list]()  
 [--disease]()  
