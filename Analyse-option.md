@@ -16,7 +16,7 @@ Will output a txt (tab separated) or csv (comma separated) file containing the d
 
 
 ## Warning
-analyse will only work one report at a time. For example:  
+__analyse will only work with one report/option at a time. For example:  __
 ```python tapes.py analyse -i /path/to/main_report.csv -o /path/to/new_report.csv --by_gene --by_sample``` will __not__ work.  
 ## Available Report Options
 See the entire details of options at the [sort function page](https://github.com/a-xavier/tapes/wiki/Sort-option).  
