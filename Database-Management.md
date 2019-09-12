@@ -5,20 +5,20 @@ First you need to download [ANNOVAR] (http://annovar.openbioinformatics.org/en/l
 
 ## First use 
 If you use TAPES to manage ANNOVAR databases for the first time you need to provide the location of your ANNOVAR folder using:  
-```python tapes.py db -s -A /path/to/annovar/```
+```python3 tapes.py db -s -A /path/to/annovar/```
 
-This will create 2 useful files : **db_config.json** and **db_vcf.json** in the same folder as **tapes.py**
+This will create 2 useful files in the src folder : **db_config.json** and **db_vcf.json** in the src folder.
 
 ## Simplified database download
 You can download only the databases needed by TAPES using:  
-```python tapes.py db -b --acmg -a hg19```
+```python3 tapes.py db -b --acmg -a hg19```
 
 ## Full database management
 
 Using the file db_config.json, you can see which databases are downloaded and which are missing.
 To flag a database for download, open **db_config.json** using any editor and replace "**MISSING**" by "**DOWNLOAD**" or "**DOWN**".
 then run:  
-```python tapes.py db -b -a hg38```  
+```python3 tapes.py db -b -a hg38```  
 
 The databases flagged for download will all be downloaded
 
