@@ -10,7 +10,7 @@
 [Quick Start](https://github.com/a-xavier/tapes/wiki/Quick-Start)  
 [Toy Workflow](https://github.com/a-xavier/tapes/wiki/Workflow)  
 ### Reports
-[--by_gene]()  
+[--by_gene](https://github.com/a-xavier/tapes/wiki/by_gene)  
 [--by_sample]()  
 [--enrichr]()  
 [--list]()  
