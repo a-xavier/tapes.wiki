@@ -8,6 +8,8 @@ The gene burden score is the sum of the probability of pathogenicity (__0.8 and 
 
 A warning will be associated if the genes is a FLAG genes (frequently mutated in exome studies), if the number of sample affected seems to be to high (half of the variants in a gene with more than half of the individuals affected) or if the gene is especially long (more than 250,000bp, which are expected to harbour more variants). 
 
+This report is useful to detect genes frequently mutated in a cohort sharing a same phenotype (but where several different variants are present).
+
 ### Example
 
 | ERCC2 | 50.726   |          |     |     |        |                    |                  |                       |                                                                                                                                                                                |
