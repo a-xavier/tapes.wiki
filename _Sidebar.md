@@ -13,7 +13,7 @@
 [--by_gene](https://github.com/a-xavier/tapes/wiki/by_gene)  
 [--by_sample](https://github.com/a-xavier/tapes/wiki/by_sample)  
 [--enrichr](https://github.com/a-xavier/tapes/wiki/Enrichr-pathway-analysis)  
-[--list]()  
+[--list](https://github.com/a-xavier/tapes/wiki/gene-list)  
 [--disease]()  
 [--kegg]()  
 ### Infos
