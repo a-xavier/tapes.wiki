@@ -19,6 +19,7 @@
 [--disease](https://github.com/a-xavier/tapes/wiki/Diseases-filtering)  
 [--kegg](https://github.com/a-xavier/tapes/wiki/Kegg-pathways-filtering)  
 ### Infos
+[PRS traits](https://github.com/a-xavier/tapes/wiki/Polygenic-Risk-Score-Disease-Trait)  
 [PS4/Enrichment](https://github.com/a-xavier/tapes/wiki/PS4-calculation)  
 [ACMG assignment](https://github.com/a-xavier/tapes/wiki/ACMG-criteria-assignment)  
 [Implementation](https://github.com/a-xavier/tapes/wiki/Implementation)  
