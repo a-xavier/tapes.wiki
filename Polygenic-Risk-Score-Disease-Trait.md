@@ -2,7 +2,9 @@
 
 Here is the list of all traits in GWAS catalogs with more than 5 SNPs.  
 
-To use with the ```--prs``` function of TAPES.
+To use with the ```--prs``` function of TAPES.  
+
+This list can also be found in the ./acmg_db/gwas_terms2.txt from the TAPES repository.
 
 | Disease/Trait                                                                                                                                                              | Number of SNPs in GWAS catalog |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
