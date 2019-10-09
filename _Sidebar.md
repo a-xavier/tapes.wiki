@@ -12,6 +12,7 @@
 [Toy Workflow](https://github.com/a-xavier/tapes/wiki/Workflow)  
 ### Reports
 [Main report](https://github.com/a-xavier/tapes/wiki/Main-report)  
+[--prs](https://github.com/a-xavier/tapes/wiki/Polygenic-Risk-Score)  
 [--by_gene](https://github.com/a-xavier/tapes/wiki/by_gene)  
 [--by_sample](https://github.com/a-xavier/tapes/wiki/by_sample)  
 [--enrichr](https://github.com/a-xavier/tapes/wiki/Enrichr-pathway-analysis)  
