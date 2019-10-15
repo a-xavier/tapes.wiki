@@ -8,7 +8,7 @@ or
 
 ```python3 tapes.py analyse -i ./main_report.txt -o ./prs_report.txt --prs "Asthma" --prs_num 40```  
 
-By using the option ```--prs``` ([see here for possible libraries](https://github.com/a-xavier/tapes/wiki/Polygenic-Risk-Score-Disease-Trait)) with the ```--analyse``` or ```-sort``` option, you will generate a report containing the genotype for the cohort samples and the public 1000genomephase3 samples for specific SNPs associated with a trait (extracted from GWAS Catalog).  
+By using the option ```--prs``` ([see here for a list of diseases and number of SNPs associated](https://github.com/a-xavier/tapes/wiki/Polygenic-Risk-Score-Disease-Trait)) with the ```--analyse``` or ```-sort``` option, you will generate a report containing the genotype for the cohort samples and the public 1000genomephase3 samples for specific SNPs associated with a trait (extracted from GWAS Catalog).  
 
 ```--prs-num``` is used to specify the number of public samples to compare to (default = 100 and maximum = 3000) 
 
