@@ -6,6 +6,8 @@ To use with the ```--prs``` function of TAPES.
 
 This list can also be found in the ./acmg_db/gwas_terms2.txt from the TAPES repository.
 
+We recommend the use of at least 20 SNPs for the PRS module.
+
 | Disease/Trait                                                                                                                                                              | Number of SNPs in GWAS catalog |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
 | 1,5-anhydroglucitol levels                                                                                                                                                 | 8                              |
