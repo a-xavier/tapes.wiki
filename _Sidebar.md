@@ -1,5 +1,5 @@
 ## [HOME](https://github.com/a-xavier/tapes/wiki)  
-[Installation/Dependencies]()
+[Installation/Dependencies](https://github.com/a-xavier/tapes/wiki/Installation-and-Dependencies)
 ### Functions
 [db](https://github.com/a-xavier/tapes/wiki/Database-Management)   
 [annotate](https://github.com/a-xavier/tapes/wiki/Annotate-option)  
