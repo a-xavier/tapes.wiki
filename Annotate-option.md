@@ -16,7 +16,7 @@ TAPES allow to output either annotated csv (comma separated), txt (tab separated
 
 ## Simplified annotation  
 To annotate a vcf files using just the necessary annotation for TAPES, then run:  
-```python3 tapes.py annotate -i /path/to/variant_file.bcf -o /path/to/annotated_file.vcf --amcg```
+```python3 tapes.py annotate -i /path/to/variant_file.bcf -o /path/to/annotated_file.vcf --acmg```
 
 The ```--acmg``` tag will only use the [necessary annotations](https://github.com/a-xavier/tapes/wiki/Necessary-Annotations) for TAPES.
 
